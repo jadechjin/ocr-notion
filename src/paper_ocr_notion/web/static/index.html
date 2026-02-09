@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paper OCR + Notion Upload</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>PDF OCR &rarr; Notion</h1>
+        <p class="subtitle">Drag PDF files below to OCR and upload to Notion</p>
+
+        <div id="drop-zone" class="drop-zone">
+            <div class="drop-zone__prompt">
+                <span class="drop-zone__icon">&#128196;</span>
+                <p>Drag &amp; drop PDF files here</p>
+                <p class="drop-zone__hint">or click to browse</p>
+            </div>
+            <input type="file" id="file-input" multiple accept=".pdf" hidden>
+        </div>
+
+        <div id="file-list" class="file-list" hidden></div>
+
+        <button id="upload-btn" class="btn" hidden>Upload &amp; Process</button>
+
+        <div id="progress-section" class="progress-section" hidden>
+            <h2>Processing</h2>
+            <div id="progress-list"></div>
+        </div>
+
+        <div id="result-section" class="result-section" hidden>
+            <h2>Results</h2>
+            <div id="result-list"></div>
+        </div>
+    </div>
+
+    <script src="/upload.js"></script>
+</body>
+</html>
